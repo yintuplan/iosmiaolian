@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>使用条款 - 妙脸</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 20px;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section h2 {
+            color: #f5576c;
+            font-size: 24px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .section h3 {
+            color: #f093fb;
+            font-size: 20px;
+            margin: 20px 0 10px 0;
+        }
+
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .section ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+
+        .section li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .highlight-box {
+            background: #fff5f8;
+            border-left: 4px solid #f5576c;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .warning-box {
+            background: #fff8e6;
+            border-left: 4px solid #ffa500;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .important {
+            background: #ffe6e6;
+            border-left: 4px solid #ff4444;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+
+        .info-box {
+            background: #e6f7ff;
+            border-left: 4px solid #1890ff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            display: inline-block;
+        }
+
+        .contact-info a {
+            color: #f5576c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .back-link:hover {
+            transform: translateY(-2px);
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        table th {
+            background: #f093fb;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        table tr:last-child td {
+            border-bottom: none;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .header {
+                padding: 30px 20px;
+            }
+
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .content {
+                padding: 25px 20px;
+            }
+
+            .section h2 {
+                font-size: 20px;
+            }
+
+            .section h3 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>使用条款（用户协议）</h1>
+            <p>最后更新日期：2025年1月</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <p><strong>欢迎使用妙脸！</strong></p>
+                <p>本使用条款（以下简称"本协议"）是您与妙脸团队（以下简称"我们"或"妙脸"）之间关于您使用妙脸移动应用程序及相关服务（以下简称"本服务"）的法律协议。</p>
+                <div class="important">
+                    <strong>重要提示：</strong>
+                    <ul style="margin-top: 10px;">
+                        <li>请您仔细阅读并充分理解本协议的全部内容，特别是以<strong>加粗</strong>标注的条款</li>
+                        <li>使用本服务即表示您已阅读、理解并同意接受本协议的约束</li>
+                        <li>如果您未满18周岁，请在法定监护人的陪同下阅读本协议</li>
+                        <li>如果您不同意本协议的任何内容，请立即停止使用本服务</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>一、服务说明</h2>
+
+                <h3>1.1 服务内容</h3>
+                <p>妙脸是一款基于人工智能技术的图像和视频处理应用，主要提供以下功能：</p>
+                <ul>
+                    <li><strong>图片换脸：</strong>使用AI技术将您的面部特征融合到模板图片中</li>
+                    <li><strong>视频换脸：</strong>使用AI技术将您的面部特征融合到视频中</li>
+                    <li><strong>AI绘画：</strong>基于文字描述生成AI艺术作品</li>
+                    <li><strong>其他AI工具：</strong>包括人脸美颜、年龄变化、性别变化、图片变清晰、去水印、图片跳舞等</li>
+                    <li><strong>模板库：</strong>提供多种精选模板供您选择</li>
+                    <li><strong>作品管理：</strong>保存和管理您的创作作品</li>
+                </ul>
+
+                <h3>1.2 服务性质</h3>
+                <div class="warning-box">
+                    <p><strong>重要说明：</strong></p>
+                    <ul>
+                        <li>妙脸提供的是娱乐性和创意性的图像处理服务</li>
+                        <li>处理结果仅供个人娱乐和创意用途，不得用于商业用途或任何违法目的</li>
+                        <li>我们不对AI算法生成的结果的准确性、真实性或适用性作任何保证</li>
+                        <li>您应对使用本服务创作的内容承担全部责任</li>
+                    </ul>
+                </div>
+
+                <h3>1.3 服务变更</h3>
+                <p>我们保留随时修改、暂停或终止部分或全部服务的权利，包括但不限于：</p>
+                <ul>
+                    <li>调整功能特性和服务内容</li>
+                    <li>优化算法和处理流程</li>
+                    <li>修改或删除某些功能</li>
+                    <li>更新用户界面和交互设计</li>
+                </ul>
+                <p>我们会尽力在进行重大变更前通过应用内通知或其他合理方式通知您。</p>
+            </div>
+
+            <div class="section">
+                <h2>二、账户注册与使用</h2>
+
+                <h3>2.1 账户注册</h3>
+                <ul>
+                    <li>您可以通过Apple ID登录使用本服务</li>
+                    <li>您应提供真实、准确、完整的信息</li>
+                    <li>您应妥善保管您的账户信息和登录凭证</li>
+                    <li>您对通过您的账户进行的所有活动负责</li>
+                </ul>
+
+                <h3>2.2 账户安全</h3>
+                <div class="highlight-box">
+                    <p><strong>您的责任：</strong></p>
+                    <ul>
+                        <li>不得将账户转让、出售或出借给他人</li>
+                        <li>如发现账户被未经授权使用，应立即通知我们</li>
+                        <li>因您未能妥善保管账户信息导致的损失，由您自行承担</li>
+                    </ul>
+                </div>
+
+                <h3>2.3 账户注销</h3>
+                <p>您有权随时申请注销账户。注销后：</p>
+                <ul>
+                    <li>您将无法再使用该账户登录</li>
+                    <li>您的个人信息将在30天内被删除</li>
+                    <li>未使用的积分和会员权益将失效，不予退还</li>
+                    <li>您的作品将被永久删除，无法恢复</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>三、用户行为规范</h2>
+
+                <h3>3.1 禁止行为</h3>
+                <div class="important">
+                    <p><strong>您在使用本服务时，严禁从事以下行为：</strong></p>
+                    <ul>
+                        <li>❌ 上传、处理或传播违反法律法规的内容</li>
+                        <li>❌ 上传、处理或传播侵犯他人知识产权、肖像权、隐私权等合法权益的内容</li>
+                        <li>❌ 上传、处理或传播暴力、色情、恐怖、赌博、毒品等违法有害信息</li>
+                        <li>❌ 制作或传播虚假信息、深度伪造内容（Deepfake），用于欺诈、诽谤或其他非法目的</li>
+                        <li>❌ 未经他人同意，使用他人的照片或视频进行换脸处理</li>
+                        <li>❌ 将处理后的内容用于商业用途（除非获得授权）</li>
+                        <li>❌ 逆向工程、反编译或破解本应用</li>
+                        <li>❌ 干扰或破坏本服务的正常运行</li>
+                        <li>❌ 使用外挂、机器人或其他自动化工具滥用本服务</li>
+                        <li>❌ 批量注册账号或恶意刷取积分</li>
+                    </ul>
+                </div>
+
+                <h3>3.2 内容审核</h3>
+                <p>我们有权（但无义务）对用户上传的内容进行审核，对违反本协议的内容和账户采取以下措施：</p>
+                <ul>
+                    <li>拒绝处理或删除违规内容</li>
+                    <li>限制或暂停账户功能</li>
+                    <li>永久封禁账户</li>
+                    <li>向有关部门报告违法行为</li>
+                </ul>
+
+                <h3>3.3 合理使用</h3>
+                <div class="info-box">
+                    <p><strong>为确保服务质量，我们可能对以下方面进行限制：</strong></p>
+                    <ul>
+                        <li>单次上传文件的大小和格式</li>
+                        <li>每日处理次数上限</li>
+                        <li>并发处理任务数量</li>
+                        <li>存储空间和作品数量</li>
+                    </ul>
+                    <p>具体限制可能因您的会员等级而异。</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>四、订阅服务与付费条款</h2>
+
+                <h3>4.1 服务类型</h3>
+                <p>妙脸提供以下付费服务：</p>
+
+                <div class="table-container">
+                    <table>
+                        <tr>
+                            <th>服务类型</th>
+                            <th>说明</th>
+                        </tr>
+                        <tr>
+                            <td><strong>积分购买</strong></td>
+                            <td>按需购买积分，用于单次处理（一次性消费，不退款）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>VIP会员</strong></td>
+                            <td>订阅制服务，享受更多权益和优惠（自动续费）</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <h3>4.2 VIP会员权益</h3>
+                <p>VIP会员享有以下权益（具体权益以应用内实际展示为准）：</p>
+                <ul>
+                    <li>✨ 专属VIP标识和头像框</li>
+                    <li>🎨 高清无水印作品</li>
+                    <li>⚡ 优先处理队列</li>
+                    <li>🎁 每日免费积分赠送</li>
+                    <li>🌟 专属模板和功能</li>
+                    <li>💾 更大的存储空间</li>
+                </ul>
+
+                <h3>4.3 订阅周期与价格</h3>
+                <div class="highlight-box">
+                    <p>VIP会员订阅方案（价格可能因促销活动调整）：</p>
+                    <ul>
+                        <li><strong>月度会员：</strong>¥30/月</li>
+                        <li><strong>季度会员：</strong>¥68/季度（节省¥22）</li>
+                        <li><strong>年度会员：</strong>¥198/年（节省¥162）</li>
+                    </ul>
+                    <p><strong>实际价格以App Store显示为准。</strong></p>
+                </div>
+
+                <h3>4.4 自动续费说明</h3>
+                <div class="important">
+                    <p><strong>重要：VIP会员采用自动续费订阅制</strong></p>
+                    <ul>
+                        <li>📅 <strong>扣费时间：</strong>订阅到期前24小时内自动从您的Apple ID账户扣费</li>
+                        <li>🔄 <strong>续费周期：</strong>按您选择的订阅周期（月/季/年）自动续费</li>
+                        <li>💰 <strong>续费价格：</strong>按当前订阅价格续费（可能因促销变化）</li>
+                        <li>⏰ <strong>取消时间：</strong>必须在当前订阅周期结束前至少24小时取消，否则将自动续费</li>
+                        <li>✅ <strong>续费确认：</strong>购买确认后，费用将从您的Apple ID账户扣除</li>
+                    </ul>
+                </div>
+
+                <h3>4.5 如何取消自动续费</h3>
+                <div class="info-box">
+                    <p><strong>通过Apple设备取消订阅：</strong></p>
+                    <ol style="margin-top: 10px; padding-left: 20px;">
+                        <li>打开iOS设备的"设置"应用</li>
+                        <li>点击顶部的Apple ID（您的头像和姓名）</li>
+                        <li>点击"订阅"</li>
+                        <li>找到"妙脸"订阅</li>
+                        <li>点击"取消订阅"</li>
+                    </ol>
+                    <p style="margin-top: 15px;"><strong>注意：</strong></p>
+                    <ul>
+                        <li>取消后，您仍可使用VIP权益至当前订阅周期结束</li>
+                        <li>在当前周期结束后，订阅将不会自动续费</li>
+                        <li>您可以随时重新订阅</li>
+                    </ul>
+                </div>
+
+                <h3>4.6 退款政策</h3>
+                <div class="warning-box">
+                    <p><strong>退款规则：</strong></p>
+                    <ul>
+                        <li><strong>积分购买：</strong>一经购买，不予退款（除非存在技术故障导致未到账）</li>
+                        <li><strong>VIP订阅：</strong>根据Apple的订阅政策，一般情况下不支持退款</li>
+                        <li><strong>特殊情况：</strong>如果您认为存在不当扣费或技术问题，请联系Apple客服申请退款</li>
+                        <li><strong>退款途径：</strong>所有退款申请需通过App Store处理，我们无法直接处理退款</li>
+                    </ul>
+                    <p><strong>Apple退款流程：</strong></p>
+                    <ol style="margin-top: 10px; padding-left: 20px;">
+                        <li>访问 <a href="https://reportaproblem.apple.com/" target="_blank" style="color: #f5576c;">reportaproblem.apple.com</a></li>
+                        <li>使用您的Apple ID登录</li>
+                        <li>找到相关订单并申请退款</li>
+                        <li>说明退款原因</li>
+                        <li>等待Apple审核（通常48小时内）</li>
+                    </ol>
+                </div>
+
+                <h3>4.7 价格变更</h3>
+                <p>我们保留随时调整价格的权利。价格变更将在您下次续费时生效，不影响当前订阅周期。我们会在价格变更前通过应用内通知或电子邮件提前告知您。</p>
+
+                <h3>4.8 促销活动</h3>
+                <p>我们可能不时推出促销活动（如限时折扣、首次订阅优惠等）。促销活动的具体规则以活动页面说明为准。促销价格通常仅适用于首次订阅周期，续费时将恢复正常价格。</p>
+            </div>
+
+            <div class="section">
+                <h2>五、积分系统</h2>
+
+                <h3>5.1 积分获取</h3>
+                <p>您可以通过以下方式获得积分：</p>
+                <ul>
+                    <li>新用户注册赠送</li>
+                    <li>每日签到奖励</li>
+                    <li>完成特定任务</li>
+                    <li>购买积分套餐</li>
+                    <li>VIP会员每日赠送</li>
+                    <li>参与促销活动</li>
+                </ul>
+
+                <h3>5.2 积分使用</h3>
+                <ul>
+                    <li>使用AI换脸、AI绘画等功能需要消耗积分</li>
+                    <li>不同功能消耗的积分数量不同，具体以应用内显示为准</li>
+                    <li>积分一旦使用，无法退还</li>
+                </ul>
+
+                <h3>5.3 积分有效期</h3>
+                <div class="highlight-box">
+                    <ul>
+                        <li><strong>购买的积分：</strong>永久有效</li>
+                        <li><strong>赠送的积分：</strong>部分赠送积分可能有有效期，具体以获取时的说明为准</li>
+                        <li><strong>账号注销：</strong>注销账号后，所有积分将清零，不予退还</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>六、知识产权</h2>
+
+                <h3>6.1 我们的权利</h3>
+                <p>本服务及其所有内容（包括但不限于软件、技术、算法、界面设计、文字、图片、音频、视频、模板等）的知识产权归妙脸团队或其授权方所有，受中国及国际版权法保护。</p>
+
+                <h3>6.2 用户内容</h3>
+                <div class="highlight-box">
+                    <p><strong>关于您上传和创作的内容：</strong></p>
+                    <ul>
+                        <li><strong>您的所有权：</strong>您上传的原始照片/视频的所有权归您所有</li>
+                        <li><strong>处理结果：</strong>使用本服务生成的作品，您享有使用权</li>
+                        <li><strong>授权给我们：</strong>您授予我们免费、非独占的许可，用于：
+                            <ul style="margin-top: 5px;">
+                                <li>提供和改进服务</li>
+                                <li>存储和展示您的作品（仅在您的账户内）</li>
+                                <li>进行技术处理和优化</li>
+                            </ul>
+                        </li>
+                        <li><strong>不会对外展示：</strong>未经您同意,我们不会公开展示或分享您的作品</li>
+                    </ul>
+                </div>
+
+                <h3>6.3 侵权责任</h3>
+                <div class="important">
+                    <p><strong>您承诺并保证：</strong></p>
+                    <ul>
+                        <li>您上传的内容不侵犯任何第三方的知识产权、肖像权、隐私权或其他合法权益</li>
+                        <li>您对使用本服务创作的内容的使用方式负全部责任</li>
+                        <li>如因您的内容导致我们遭受任何索赔、损失或法律责任，您应承担全部责任并赔偿我们的损失</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>七、免责声明</h2>
+
+                <h3>7.1 服务可用性</h3>
+                <div class="warning-box">
+                    <p><strong>我们不保证：</strong></p>
+                    <ul>
+                        <li>服务将不间断、及时、安全或无错误</li>
+                        <li>服务结果将满足您的期望</li>
+                        <li>所有错误都将被修正</li>
+                        <li>服务器或网络不会遭受攻击或故障</li>
+                    </ul>
+                    <p>我们会努力提供稳定的服务，但由于技术限制、网络状况等不可控因素，可能会出现短暂的服务中断或故障。</p>
+                </div>
+
+                <h3>7.2 AI生成内容</h3>
+                <div class="important">
+                    <p><strong>关于AI处理结果：</strong></p>
+                    <ul>
+                        <li>AI算法生成的内容可能存在不准确、不自然或其他缺陷</li>
+                        <li>我们不对AI生成内容的质量、真实性或适用性作任何保证</li>
+                        <li>您应自行判断和使用AI生成的内容</li>
+                        <li>我们不对您因使用AI生成内容而遭受的任何损失承担责任</li>
+                    </ul>
+                </div>
+
+                <h3>7.3 第三方服务</h3>
+                <p>本服务可能包含指向第三方网站或服务的链接。我们对这些第三方服务的内容、隐私政策或做法不承担任何责任。</p>
+
+                <h3>7.4 不可抗力</h3>
+                <p>因以下不可抗力或不可归责于我们的原因导致的服务中断或用户损失，我们不承担责任：</p>
+                <ul>
+                    <li>自然灾害（地震、洪水、台风等）</li>
+                    <li>战争、暴乱、罢工等社会事件</li>
+                    <li>政府行为、法律法规变更</li>
+                    <li>黑客攻击、计算机病毒</li>
+                    <li>电信部门技术调整导致的重大影响</li>
+                    <li>其他不可预见、不可避免且不能克服的客观情况</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>八、隐私保护</h2>
+                <p>我们非常重视您的隐私保护。关于我们如何收集、使用、存储和保护您的个人信息，请查阅我们的 <a href="privacy-policy.html" style="color: #f5576c; font-weight: 600;">隐私政策</a>。</p>
+                <p>使用本服务即表示您同意我们按照隐私政策处理您的个人信息。</p>
+            </div>
+
+            <div class="section">
+                <h2>九、协议的变更与终止</h2>
+
+                <h3>9.1 协议变更</h3>
+                <p>我们保留随时修改本协议的权利。当我们对协议进行重大变更时，我们会：</p>
+                <ul>
+                    <li>在应用内发送通知</li>
+                    <li>在本页面更新"最后更新日期"</li>
+                    <li>通过电子邮件通知（如果您提供了邮箱）</li>
+                </ul>
+                <p>变更后的协议一经发布即生效。如果您不同意变更后的协议，应立即停止使用本服务。继续使用本服务即表示您接受变更后的协议。</p>
+
+                <h3>9.2 服务终止</h3>
+                <p>在以下情况下，我们有权终止向您提供服务：</p>
+                <ul>
+                    <li>您违反本协议的任何条款</li>
+                    <li>您从事违法或不当行为</li>
+                    <li>您滥用服务或干扰服务正常运行</li>
+                    <li>您长期（如超过1年）未使用服务</li>
+                    <li>基于法律法规或监管要求</li>
+                    <li>我们因业务调整决定终止服务（将提前通知）</li>
+                </ul>
+                <div class="warning-box">
+                    <p><strong>服务终止后果：</strong></p>
+                    <ul>
+                        <li>您的账户将被注销，无法登录</li>
+                        <li>您的所有数据和作品将被删除</li>
+                        <li>未使用的积分和会员权益将失效，不予退还</li>
+                        <li>我们不对因服务终止造成的损失承担责任（因我们违约导致的除外）</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>十、争议解决</h2>
+
+                <h3>10.1 适用法律</h3>
+                <p>本协议的订立、执行、解释及争议解决均适用中华人民共和国法律（不包括冲突法）。</p>
+
+                <h3>10.2 争议解决方式</h3>
+                <p>因本协议引起的或与本协议有关的任何争议，双方应首先通过友好协商解决。如协商不成，任何一方均可向妙脸团队所在地有管辖权的人民法院提起诉讼。</p>
+
+                <h3>10.3 可分割性</h3>
+                <p>如果本协议的任何条款被有管辖权的法院认定为无效或不可执行，该条款将在最小必要范围内被修改或删除，本协议的其余条款将继续有效。</p>
+            </div>
+
+            <div class="section">
+                <h2>十一、联系我们</h2>
+                <p>如果您对本协议有任何疑问、意见或建议，或需要客户服务支持，请通过以下方式联系我们：</p>
+                <div class="contact-info">
+                    <p><strong>📧 电子邮件：</strong><a href="mailto:support@miaolian.app">support@miaolian.app</a></p>
+                    <p><strong>🏢 公司名称：</strong>妙脸团队</p>
+                </div>
+                <p style="margin-top: 20px;">我们将在收到您的消息后15个工作日内回复您。</p>
+            </div>
+
+            <div class="section">
+                <h2>十二、其他条款</h2>
+
+                <h3>12.1 完整协议</h3>
+                <p>本协议（包括隐私政策）构成您与妙脸团队之间关于使用本服务的完整协议，取代此前双方就同一事项达成的任何口头或书面协议。</p>
+
+                <h3>12.2 权利保留</h3>
+                <p>本协议未明确授予您的任何权利均由妙脸团队保留。</p>
+
+                <h3>12.3 语言</h3>
+                <p>本协议以简体中文撰写。如有其他语言版本，以简体中文版本为准。</p>
+            </div>
+
+            <div class="section">
+                <div class="important">
+                    <p><strong>感谢您使用妙脸！</strong></p>
+                    <p>如果您对本协议有任何疑问，请随时联系我们。我们期待为您提供优质的服务！</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 妙脸团队. 保留所有权利.</p>
+            <p>最后更新日期：2025年1月</p>
+            <a href="index.html" class="back-link">← 返回首页</a>
+        </div>
+    </div>
+</body>
+</html>
